@@ -2,10 +2,10 @@
 #define EASYFIND_HPP
 
 #include <algorithm>
-#include <iterator>
-#include <vector>
-#include <iostream>
-#include <string>
+#include <exception>
+
+template <typename T>
+typename T::iterator easyfind(T &src, const int target);
 
 class NotFoundException : public std::exception
 {

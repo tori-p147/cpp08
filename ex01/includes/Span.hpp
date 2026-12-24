@@ -1,12 +1,8 @@
 #ifndef SPAN_HPP
 #define SPAN_HPP
 
-#include <limits>
-#include <algorithm>
 #include <vector>
-#include <iostream>
-#include <string>
-#include <iterator>
+#include <algorithm>
 
 class Span {
     private:
