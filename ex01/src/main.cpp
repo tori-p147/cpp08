@@ -1,4 +1,6 @@
 #include "Span.hpp"
+#include <iostream>
+#include <algorithm>
 
 int main()
 {
